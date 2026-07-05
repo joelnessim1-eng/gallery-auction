@@ -1,0 +1,9 @@
+{
+  "name": "gallery-auction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online viewing room / single-lot fine art auction",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
